@@ -47,9 +47,28 @@ INID (Internationally agreed Numbers for the Identification of Data) codes are t
 | (73) | 专利权人 | Patentee(s) — note this can differ from the (71) applicant if ownership was assigned after filing |
 | (74) | 专利代理机构 / 专利代理师 | Patent Agency / Patent Attorney(s) or Agent(s) |
 
+## Patent Register Extract (专利登记簿副本)
+
+A separate document from the certificate and the gazette page — this is an official transcript of the patent's current legal status from the patent register, and is sometimes requested as stronger evidence than the certificate alone because it reflects the *current* state of the patent (ownership, legal status) rather than the state at the time of grant.
+
+| Chinese field | Standard English translation |
+|---|---|
+| 专利号 | Patent Number |
+| 证书号 | Certificate Number |
+| 发明名称 | Title of Invention |
+| 申请日 | Application Date |
+| 公开日 | Publication Date |
+| 授权日 | Grant Date |
+| 主分类号 | Main Classification Number |
+| 发明人 | Inventor(s) |
+| 专利权人（含地址、邮政编码、国籍或注册的国家或地区） | Patentee (including Address, Postal Code, and Nationality or Country/Region of Registration) — if there is more than one patentee, list each with their own address/postal code/nationality rather than merging them |
+| 法律状态 | Legal Status (e.g. "valid," "lapsed due to non-payment of annual fee," "pending") — translate exactly as stated; this field can change between when the certificate was issued and when the register extract was requested |
+| 其他登记事项 | Other Registration Matters (e.g. recorded pledges, licenses, or ownership transfers — translate in full if present, since this is often exactly why an extract was requested instead of just the certificate) |
+
 ## Common pitfalls
 
 - **(71) Applicant vs. (73) Patentee are not always the same entity.** If a document only has (73) with no (71), or vice versa, don't infer the missing one — leave it blank if the source doesn't state it, since ownership can change between filing and grant.
 - The **patent type suffix letter** (A/B/U/S) and the **(12) header phrase** should agree — a mismatch (e.g. calling a `U`-suffix number an "invention patent" instead of a "utility model patent") is a factual error, not a stylistic choice.
 - When both a certificate and a gazette page exist for the same patent, cross-check that the patentee name and patent number are translated identically across both documents.
 - For a design patent (外观设计, suffix `S`), the "abstract" position is sometimes replaced by representative drawings rather than text — don't force an "Abstract" translation where the original has none.
+- If both a certificate/gazette page and a register extract are submitted in the same case, the "Legal Status" on the extract reflects a *later* point in time than the certificate's grant date — don't assume the two documents are redundant or that any apparent discrepancy is a translation error; the register extract is meant to show the current status.

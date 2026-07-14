@@ -1,6 +1,6 @@
 # USCIS Translation Checklist
 
-A practical, source-cited checklist for translating Chinese immigration documents — civil documents (birth certificates, hukou/household registers, marriage certificates, ID cards), academic documents (diplomas and transcripts), EB-5 source-of-funds financial records (bank statements, tax records), and EB-1A/NIW business & IP evidence (patents, business licenses, software copyright) — for USCIS filings. Includes ready-to-adapt field-mapping templates and a translator's declaration template that meets the federal certification requirement.
+A practical, source-cited checklist for translating Chinese immigration documents — civil documents (birth certificates, hukou/household registers, marriage certificates, ID cards), academic documents (diplomas and transcripts), EB-5 source-of-funds financial records (bank statements, reconciliation/credit card statements, tax records, real estate ownership certificates), and EB-1A/NIW business & IP evidence (patents, trademarks, business licenses, software copyright, accounting firm certificates) — for USCIS filings. Includes ready-to-adapt field-mapping templates and a translator's declaration template that meets the federal certification requirement.
 
 This is not legal advice. It is a reference checklist compiled from the regulatory text and from patterns seen across hundreds of real USCIS immigration filings. Always confirm current requirements with your attorney or accredited representative.
 
@@ -44,21 +44,32 @@ That means a translation is only useful to a petition if it (a) is complete, (b)
 - [ ] ID number transcribed exactly and consistently with every other document in the case (see `templates/identification-card-field-mapping.md`)
 - [ ] Name romanized consistently with the passport
 
-### EB-5 source of funds (bank statements & tax records)
+### EB-5 source of funds (bank statements, reconciliation statements, credit card statements & tax records)
 - [ ] Every transaction row translated, not summarized — officers may trace specific transactions back to the source-of-funds narrative
 - [ ] Numeric fields (amounts, balances) go through a dedicated numbers-focused review, separate from language proofreading
 - [ ] Bank/branch names and tax authority names translated consistently across every statement and letter in the same bundle
-- [ ] Verification codes and record numbers preserved, not treated as decorative (see `templates/eb5-source-of-funds-field-mapping.md`)
+- [ ] Verification codes and record numbers preserved, not treated as decorative
+- [ ] Reconciliation statements (period balances/totals) not forced into a transaction-list format, or vice versa (see `templates/eb5-source-of-funds-field-mapping.md`)
 
-### Patents (专利证书 / 专利公开文献)
-- [ ] Patentee name and patent number translated identically across the certificate and any gazette/specification page
+### Patents (专利证书 / 专利公开文献 / 专利登记簿副本)
+- [ ] Patentee name and patent number translated identically across the certificate, any gazette/specification page, and any register extract
 - [ ] Patent type suffix (A/B/U/S) matches the translated type label (invention application / invention patent / utility model / design)
-- [ ] INID-coded bibliographic fields ((21) filing number, (54) title, (57) abstract, etc.) mapped using standard WIPO labels, not ad hoc phrasing (see `templates/patent-field-mapping.md`)
+- [ ] INID-coded bibliographic fields ((21) filing number, (54) title, (57) abstract, etc.) mapped using standard WIPO labels, not ad hoc phrasing
+- [ ] If a register extract is submitted, its "Legal Status" is understood as a later snapshot than the certificate's grant date, not a discrepancy (see `templates/patent-field-mapping.md`)
 
-### Business license, high-tech enterprise certificate, software copyright (营业执照 / 高新技术企业证书 / 软件著作权登记证书)
+### Trademark registration certificate (商标注册证)
+- [ ] Nice Classification number preserved as a number; the approved goods/services description translated in full
+- [ ] Registrant name translated identically to the business license and other exhibits (see `templates/trademark-registration-field-mapping.md`)
+
+### Business license, high-tech enterprise certificate, software copyright, accounting firm certificate (营业执照 / 高新技术企业证书 / 软件著作权登记证书 / 会计师事务所执业证)
 - [ ] Company name translated identically across the license, any letters of support, and the applicant's resume
 - [ ] Registered capital, dates, and registration/certificate numbers transcribed exactly
-- [ ] Software/work registration number and certificate number kept as two distinct identifiers, not merged (see `templates/business-credentials-field-mapping.md`)
+- [ ] Software copyright registration number and certificate number kept as two distinct identifiers, not merged
+- [ ] Development-environment and runtime-environment fields on a software registration confirmation not swapped with each other (see `templates/business-credentials-field-mapping.md`)
+
+### Real estate / property ownership certificate (房屋所有权证 / 不动产权证书)
+- [ ] Certificate number and "real property city and number" kept as two distinct identifiers
+- [ ] Correct certificate format identified (older 房屋所有权证 vs. current unified 不动产权证书) rather than assuming missing fields are errors (see `templates/real-estate-ownership-certificate-field-mapping.md`)
 
 ## Templates in this repo
 
@@ -68,15 +79,17 @@ That means a translation is only useful to a petition if it (a) is complete, (b)
 - [`templates/marriage-certificate-field-mapping.md`](templates/marriage-certificate-field-mapping.md) — Chinese marriage certificate field → standard English field mapping
 - [`templates/diploma-transcript-field-mapping.md`](templates/diploma-transcript-field-mapping.md) — Chinese diploma/transcript field → standard English field mapping, with notes for WES-style credential evaluation
 - [`templates/identification-card-field-mapping.md`](templates/identification-card-field-mapping.md) — Chinese Resident Identity Card field mapping
-- [`templates/eb5-source-of-funds-field-mapping.md`](templates/eb5-source-of-funds-field-mapping.md) — bank statement and tax record field mapping for EB-5 source-of-funds bundles
-- [`templates/patent-field-mapping.md`](templates/patent-field-mapping.md) — patent certificate and gazette/specification field mapping, including standard WIPO INID codes
-- [`templates/business-credentials-field-mapping.md`](templates/business-credentials-field-mapping.md) — business license, high-tech enterprise certificate, and software copyright/work registration field mapping
+- [`templates/eb5-source-of-funds-field-mapping.md`](templates/eb5-source-of-funds-field-mapping.md) — bank statement, bank reconciliation statement, credit card statement, and tax record field mapping for EB-5 source-of-funds bundles
+- [`templates/patent-field-mapping.md`](templates/patent-field-mapping.md) — patent certificate, gazette/specification, and register-extract field mapping, including standard WIPO INID codes
+- [`templates/trademark-registration-field-mapping.md`](templates/trademark-registration-field-mapping.md) — trademark registration certificate field mapping
+- [`templates/business-credentials-field-mapping.md`](templates/business-credentials-field-mapping.md) — business license, high-tech enterprise certificate, software copyright registration (certificate + detailed registry record), and accounting firm practicing certificate field mapping
+- [`templates/real-estate-ownership-certificate-field-mapping.md`](templates/real-estate-ownership-certificate-field-mapping.md) — real estate/property ownership certificate field mapping (both historical and current certificate formats)
 
 These are starting points, not final legal documents — always have the specific format reviewed against the current requirements of the receiving agency (USCIS, IRCC, UKVI, WES, etc.) before submission.
 
 ## Contributing
 
-Corrections and additional document types (recommendation letters, judging/media evidence for EB-1A, house property/asset documents, driving licenses, etc.) are welcome via pull request. Please cite the specific regulation, form instructions, or agency guidance behind any change — this repo intentionally avoids unsourced claims.
+Corrections and additional document types (recommendation letters, judging/media evidence for EB-1A, vehicle registration certificates, etc.) are welcome via pull request. Please cite the specific regulation, form instructions, or agency guidance behind any change — this repo intentionally avoids unsourced claims.
 
 ## About
 
