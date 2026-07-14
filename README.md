@@ -1,0 +1,61 @@
+# USCIS Translation Checklist
+
+A practical, source-cited checklist for translating Chinese immigration documents (birth certificates, hukou/household registers, diplomas and transcripts, marriage certificates) for USCIS filings — plus ready-to-adapt field-mapping templates and a translator's declaration template that meets the federal certification requirement.
+
+This is not legal advice. It is a reference checklist compiled from the regulatory text and from patterns seen across hundreds of real USCIS immigration filings. Always confirm current requirements with your attorney or accredited representative.
+
+## Why this exists
+
+Under **8 CFR 103.2(b)(3)**, USCIS regulations state:
+
+> *"Any document containing foreign language submitted to USCIS shall be accompanied by a full English language translation which the translator has certified as complete and accurate, and by the translator's certification that he or she is competent to translate from the foreign language into English."*
+
+That means a translation is only useful to a petition if it (a) is complete, (b) is accompanied by a signed certification of the translator's competence and accuracy, and (c) preserves the information USCIS officers actually check against the source document (seals, certificate numbers, dates, names). A plain machine translation with no certification statement does not satisfy this requirement, and inconsistent translation of the same name/institution across multiple exhibits in the same case is one of the more common reasons officers issue a Request for Evidence (RFE) on translated documents.
+
+## Checklist by document type
+
+### Birth certificate (出生证明)
+- [ ] Full text of the issuing authority's seal/stamp translated or explicitly noted (not left as an unexplained image)
+- [ ] Certificate/registration number transcribed exactly as printed
+- [ ] Applicant name romanized consistently with the passport and every other filing in the case
+- [ ] Parent names romanized consistently with any other document where they appear (e.g. marriage certificate, hukou)
+- [ ] Translator's certification attached (see `templates/translators-declaration.md`)
+
+### Hukou / household register (户口本)
+- [ ] Cover page translated
+- [ ] Each relevant family member's page translated in full, including the household-relationship field (户主关系)
+- [ ] Move-in/move-out history (迁入迁出) rows translated, not skipped as "not relevant"
+- [ ] ID number transcribed exactly
+- [ ] Household-relationship terms mapped to standard English equivalents consistently across every member's page (see `templates/hukou-field-mapping.md`)
+
+### Marriage certificate (结婚证)
+- [ ] Both the photo page and the internal registration-details page translated (the registration page carries the certificate number and issuing authority — officers often check both)
+- [ ] Both spouses' names romanized consistently with their passports and the petition
+- [ ] Dates translated unambiguously (e.g. "March 5, 2019", not "3/5/2019")
+
+### Diploma & transcript (毕业证 / 成绩单, incl. for WES or similar evaluation)
+- [ ] Course names translated consistently between the diploma and the transcript
+- [ ] Grading scale stated as-is (100-point, 5-point GPA, pass/fail), not converted — conversion is the evaluator's job, not the translator's
+- [ ] Degree title translated using its accepted standard English equivalent rather than a literal word-for-word translation
+- [ ] If the translation will also be used in a USCIS filing (e.g. EB-2 NIW), it additionally carries the 8 CFR 103.2(b)(3) certification, not just the credential-evaluator's required format
+
+## Templates in this repo
+
+- [`templates/translators-declaration.md`](templates/translators-declaration.md) — a translator's certification statement structured to satisfy the "competent to translate" + "complete and accurate" language of 8 CFR 103.2(b)(3)
+- [`templates/hukou-field-mapping.md`](templates/hukou-field-mapping.md) — Chinese hukou field → standard English field mapping
+- [`templates/birth-certificate-field-mapping.md`](templates/birth-certificate-field-mapping.md) — Chinese birth certificate field → standard English field mapping
+- [`templates/diploma-transcript-field-mapping.md`](templates/diploma-transcript-field-mapping.md) — Chinese diploma/transcript field → standard English field mapping, with notes for WES-style credential evaluation
+
+These are starting points, not final legal documents — always have the specific format reviewed against the current requirements of the receiving agency (USCIS, IRCC, UKVI, WES, etc.) before submission.
+
+## Contributing
+
+Corrections and additional document types (EB-5 source-of-funds documents, recommendation letters, judging/media evidence for EB-1A, etc.) are welcome via pull request. Please cite the specific regulation, form instructions, or agency guidance behind any change — this repo intentionally avoids unsourced claims.
+
+## About
+
+Maintained by [Smartlink Translation (智通翻译)](https://zhityun.com) — certified Chinese-to-English translation for USCIS / IRCC / UKVI immigration filings, delivered with a translator's declaration, bilingual company seal, and in-place image translation on every order. See [zhityun.com/en](https://zhityun.com/en) for the English-language service overview, or [zhityun.com/en/eb1a-niw-checklist](https://zhityun.com/en/eb1a-niw-checklist) for the EB-1A / NIW document checklist.
+
+## License
+
+Content in this repository (README and templates) is released under [CC BY 4.0](LICENSE) — reuse and adapt freely with attribution.
