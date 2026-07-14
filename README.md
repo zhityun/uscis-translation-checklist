@@ -32,6 +32,7 @@ That means a translation is only useful to a petition if it (a) is complete, (b)
 - [ ] Both the photo page and the internal registration-details page translated (the registration page carries the certificate number and issuing authority — officers often check both)
 - [ ] Both spouses' names romanized consistently with their passports and the petition
 - [ ] Dates translated unambiguously (e.g. "March 5, 2019", not "3/5/2019")
+- [ ] Registration-authority seal text translated in full, not left as an unexplained stamp (see `templates/marriage-certificate-field-mapping.md`)
 
 ### Diploma & transcript (毕业证 / 成绩单, incl. for WES or similar evaluation)
 - [ ] Course names translated consistently between the diploma and the transcript
@@ -44,6 +45,7 @@ That means a translation is only useful to a petition if it (a) is complete, (b)
 - [`templates/translators-declaration.md`](templates/translators-declaration.md) — a translator's certification statement structured to satisfy the "competent to translate" + "complete and accurate" language of 8 CFR 103.2(b)(3)
 - [`templates/hukou-field-mapping.md`](templates/hukou-field-mapping.md) — Chinese hukou field → standard English field mapping
 - [`templates/birth-certificate-field-mapping.md`](templates/birth-certificate-field-mapping.md) — Chinese birth certificate field → standard English field mapping
+- [`templates/marriage-certificate-field-mapping.md`](templates/marriage-certificate-field-mapping.md) — Chinese marriage certificate field → standard English field mapping
 - [`templates/diploma-transcript-field-mapping.md`](templates/diploma-transcript-field-mapping.md) — Chinese diploma/transcript field → standard English field mapping, with notes for WES-style credential evaluation
 
 These are starting points, not final legal documents — always have the specific format reviewed against the current requirements of the receiving agency (USCIS, IRCC, UKVI, WES, etc.) before submission.
@@ -55,6 +57,8 @@ Corrections and additional document types (EB-5 source-of-funds documents, recom
 ## About
 
 Maintained by [Smartlink Translation (智通翻译)](https://zhityun.com) — certified Chinese-to-English translation for USCIS / IRCC / UKVI immigration filings, delivered with a translator's declaration, bilingual company seal, and in-place image translation on every order. See [zhityun.com/en](https://zhityun.com/en) for the English-language service overview, or [zhityun.com/en/eb1a-niw-checklist](https://zhityun.com/en/eb1a-niw-checklist) for the EB-1A / NIW document checklist.
+
+If you're tracking this checklist across a real case with dozens of exhibits rather than a single document, that's the exact workflow [ImmiFlo](https://zhityun.com/ImmiFlo) is built for — a case-index workbench for immigration case preparers that keeps evidence, translated exhibits, and consistency checks (matching names/institutions across documents) organized in one place.
 
 ## License
 
